@@ -1,2 +1,8 @@
+<% @posts.each do |post| %>
+    <%=post.title%>
+    <%=post.content%>
+    <hr>
+<% end %>
 <center style="background-color: red">hello again!</center>
 <p><%= @message %></p>
+<a href="/write">글쓰러 가기</a>
