@@ -25,4 +25,8 @@ class HomeController < ApplicationController
 
         redirect_to "/hello"
     end
+
+    def modify
+
+    end
 end

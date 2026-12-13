@@ -5,6 +5,7 @@ Rails.application.routes.draw do
     get "/result" => "home#result"
     get "/write" => "home#write"
     post "/create" => "home#create"
+    get "/modify" => "home#modify"
     # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
 
     # Reveal health status on /up that returns 200 if the app boots with no exceptions, otherwise 500.
