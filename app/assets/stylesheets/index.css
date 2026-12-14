@@ -1,0 +1,18 @@
+@charset "utf-8";
+
+#header {
+    margin: 0 auto;
+    width: 1600px;
+    height: 200px;
+    display: flex;
+    line-height: 200px;
+}
+
+#logo {
+    width: calc(100% - 1300px);
+}
+
+#menu {
+    width: 1300px;
+    background-color: #0000ff;
+}
